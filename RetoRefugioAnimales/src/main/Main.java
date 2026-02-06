@@ -1033,7 +1033,7 @@ public class Main {
 
 	private static void menu() {
 		System.out.println("======================================");
-		System.out.println("          MENÚ PRINCIPAL          ");
+		System.out.println("            MENÚ PRINCIPAL            ");
 		System.out.println("======================================");
 		System.out.println(" 1️.  Alta de animal");
 		System.out.println(" 2.️  Gestión de adoptantes y adopciones");
@@ -1046,5 +1046,6 @@ public class Main {
 		System.out.println("======================================");
 
 	}
+
 
 }
